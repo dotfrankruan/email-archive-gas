@@ -7,7 +7,7 @@
  * 4. Adds a completion label to prevent duplicate processing.
  */
 
-function autoArchiveToDriveAndYahoo() {
+function archiveEmailsToDriveAndBackup() {
   // ==========================================
   // CONFIGURATION - replace every YOUR_... placeholder before running
   // ==========================================

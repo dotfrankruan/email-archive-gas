@@ -39,7 +39,7 @@ const LABEL_DONE = "ArchivedMail_Done";
 必须填写的项目：
 
 - `DRIVE_FOLDER_ID`：目标 Google Drive 文件夹的 ID。打开该文件夹后，复制网址中 `/folders/` 后面的部分。例如，网址为 `https://drive.google.com/drive/folders/EXAMPLE_FOLDER_ID` 时，填写 `EXAMPLE_FOLDER_ID`，不要填写整个网址。
-- `BACKUP_EMAIL`：用于接收 `.eml` 附件的完整邮箱地址，可以是 Yahoo、Outlook 或其他邮箱。
+- `BACKUP_EMAIL`：用于接收 `.eml` 附件的完整邮箱地址。请使用具有足够存储空间的账号。
 
 可按需修改的项目：
 
@@ -53,7 +53,7 @@ const LABEL_DONE = "ArchivedMail_Done";
 1. 打开 [Google Apps Script](https://script.google.com/) 并新建项目。
 2. 用本仓库的 `Code.gs` 覆盖编辑器中的默认代码。
 3. 填写上述配置并保存。
-4. 在函数下拉菜单中选择 `autoArchiveToDriveAndYahoo`，手动运行一次。
+4. 在函数下拉菜单中选择 `archiveEmailsToDriveAndBackup`，手动运行一次。
 5. 按提示授权脚本访问 Gmail、Google Drive 和发送邮件功能。
 
 这是仅供自己使用的脚本。首次授权时 Google 可能显示“应用未经验证”的提示，请确认当前登录账号和脚本内容无误后再继续授权。
@@ -62,7 +62,7 @@ const LABEL_DONE = "ArchivedMail_Done";
 
 在 Apps Script 项目左侧打开“触发器”（闹钟图标），添加触发器并设置：
 
-- 要运行的函数：`autoArchiveToDriveAndYahoo`
+- 要运行的函数：`archiveEmailsToDriveAndBackup`
 - 要运行的部署：`Head`
 - 事件来源：`时间驱动`
 - 时间类型：`分钟定时器`

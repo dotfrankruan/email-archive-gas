@@ -39,7 +39,7 @@ const LABEL_DONE = "ArchivedMail_Done";
 Required settings:
 
 - `DRIVE_FOLDER_ID`: The ID of the destination Google Drive folder. Open the folder and copy the part of its URL after `/folders/`. For example, if the URL is `https://drive.google.com/drive/folders/EXAMPLE_FOLDER_ID`, enter only `EXAMPLE_FOLDER_ID`, not the complete URL.
-- `BACKUP_EMAIL`: The complete email address that will receive the `.eml` attachments. It can be a Yahoo, Outlook, or other email account.
+- `BACKUP_EMAIL`: The complete email address that will receive the `.eml` attachments. Use an account with enough storage for your archive.
 
 Optional settings:
 
@@ -53,7 +53,7 @@ The placeholders committed to this repository do not contain usable account or f
 1. Open [Google Apps Script](https://script.google.com/) and create a new project.
 2. Replace the default editor contents with this repository's `Code.gs`.
 3. Fill in the configuration values and save the project.
-4. Select `autoArchiveToDriveAndYahoo` from the function menu and run it once manually.
+4. Select `archiveEmailsToDriveAndBackup` from the function menu and run it once manually.
 5. Follow the prompts to authorize access to Gmail, Google Drive, and email sending.
 
 This script is intended for your own account. Google may display an “app isn't verified” warning during the initial authorization. Check that you are signed in to the correct account and review the script before continuing.
@@ -62,7 +62,7 @@ This script is intended for your own account. Google may display an “app isn't
 
 Open **Triggers** (the clock icon) in the left sidebar of the Apps Script project. Add a trigger with these settings:
 
-- Function to run: `autoArchiveToDriveAndYahoo`
+- Function to run: `archiveEmailsToDriveAndBackup`
 - Deployment: `Head`
 - Event source: `Time-driven`
 - Time-based trigger type: `Minutes timer`
